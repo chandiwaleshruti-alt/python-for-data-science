@@ -152,4 +152,47 @@
 # else:
 #     print("not eligible")
 # 4
-marks=int(input("enter the marks:"))
+# marks=int(input("enter the marks:"))
+# if(marks>35):
+#     print("passed")
+#     if(marks>85):
+#         print("grant award")
+#     else:
+#         print("improve")
+# else:
+#     print("fail")
+# 5
+# customer=input("enter whether customer owns premium membership:").lower()
+# if customer=="yes":
+#     print("premium member")
+#     purchase=int(input("enter the purchase amount:"))
+#     if(purchase>5000):
+#         print("grant discount")
+#     else:
+#         print("add more items")
+# else:
+#     print("not a premium member")
+# 6
+# entrance_score=int(input("enter your score:"))
+# if(entrance_score>75):
+#     print("valid")
+#     graduation_marks=int(input("enter your graduation marks:"))
+#     if(graduation_marks>65):
+#         print("eligible for admission")
+#     else:
+#         print("marks not match the criteria")
+# else:
+#     print("not eligible")
+# 7 SUPPOSE THE PRODUCT IS LAPTOP
+# product=input("is the product available(yes/no)").strip().lower()
+# if product=="yes":
+#     print("available")
+#     budget=float(input("enter the your budget:"))
+#     price=float(input("enter the products price:"))
+#     if(price<=budget):
+#         print("can be purchased")
+#     else:
+#         print("budget exceeded")
+# else:
+#     print("product not available")
+# logical 
